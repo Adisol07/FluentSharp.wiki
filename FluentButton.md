@@ -1,6 +1,6 @@
 # FluentSharp Component : FluentButton
 ### Information:
-** FluentButton is the best way how to make button in your application. Handles click events **
+FluentButton is the best way how to make button in your application. Handles click events
 ### Properties:
 * BorderSize      --> Changes width of border
 * BorderRadius    --> Changes the radius of border
