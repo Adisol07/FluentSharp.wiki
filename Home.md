@@ -1,5 +1,5 @@
 # FluentSharp : Wiki
-## Latest version: 1.0.0-000 - https://github.com/Adisol07/FluentSharp/releases/tag/1.0.0-000
+### Latest version: 1.0.0-000 - https://github.com/Adisol07/FluentSharp/releases/tag/1.0.0-000
 ### Components:
 * FluentLabel - https://github.com/Adisol07/FluentSharp/wiki/FluentLabel
 * FluentHtmlLabel - https://github.com/Adisol07/FluentSharp/wiki/FluentHtmlLabel
