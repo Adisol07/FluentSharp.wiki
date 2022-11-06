@@ -8,5 +8,5 @@
 * Content         --> Changes text
 ### Events:
 * Common label events
-*               OnLeftClick  --> Triggered when user clicks(left)
+* OnLeftClick  --> Triggered when user clicks(left)
 * (Coming Soon) OnRightClick --> Triggered when user clicks(right)
