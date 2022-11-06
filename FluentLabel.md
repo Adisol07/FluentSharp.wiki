@@ -1,6 +1,6 @@
 # FluentSharp Component : FluentLabel
 ### Information:
-** FluentLabel is common way to display text in Windows Forms applications. Text and background colors can be edited. **
+FluentLabel is common way to display text in Windows Forms applications. Text and background colors can be edited
 ### Properties:
 * ForegroundColor --> Changes text color
 * BackgroundColor --> Changes background color
